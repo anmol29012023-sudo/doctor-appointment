@@ -22,6 +22,7 @@ app.use('/uploads', express.static('uploads'));
 app.use("/api/v1/user", require("./routes/userRoutes"));
 app.use("/api/v1/doctor", require("./routes/doctorRoutes"));
 app.use('/api/v1/appointment', require('./routes/appointmentRoutes'));
+app.use('/api/v1/assistant', require('./routes/assistantRoutes'));
 
 
 
