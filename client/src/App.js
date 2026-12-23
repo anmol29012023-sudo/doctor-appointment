@@ -14,6 +14,7 @@ import MyAppointments from './pages/MyAppointments';
 import KnowUsMore from './pages/KnowUsMore';
 import ContactUs from './pages/ContactUs';
 import Settings from './pages/Settings';
+import AiAssistant from './components/AiAssistant';
 
 
 function App() { 
@@ -97,6 +98,7 @@ function App() {
           </PublicRoute>
           } />
       </Routes>
+      <AiAssistant />
     </BrowserRouter>
   );
 }
